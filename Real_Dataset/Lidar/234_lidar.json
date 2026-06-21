@@ -1,0 +1,27 @@
+{
+    "meta": {
+        "total_visible_points": 1
+    },
+    "labels": {
+        "image_pixel_points": [
+            [
+                28,
+                209
+            ]
+        ],
+        "lidar_3d_points_milimeters": [
+            [
+                -536.0478722287094,
+                0.0,
+                695.0523298134273
+            ]
+        ],
+        "lidar_metadata": [
+            {
+                "angle_degrees": 322.359375,
+                "distance_mm": 877.75,
+                "quality": 15
+            }
+        ]
+    }
+}
